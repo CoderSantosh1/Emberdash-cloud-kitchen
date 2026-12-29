@@ -6,3 +6,5 @@ pnpm-lock.yaml
 pnpm-workspace.yaml
 .DS_Store
 *.log
+.vite.config.js
+.index.html
