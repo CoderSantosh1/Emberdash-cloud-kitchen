@@ -1,0 +1,95 @@
+{
+  "key": "EmberDashContact1",
+  "sectionType": "Contact",
+  "folder": "contact",
+  "name": "EmberDashContact1",
+  "editorFields": [
+    "eyebrow",
+    "headingPrefix",
+    "headingHighlight",
+    "headingSuffix",
+    "description",
+    "info",
+    "badge",
+    "form"
+  ],
+  "defaultContent": {
+    "eyebrow": "Order & Catering",
+    "headingPrefix": "Craving Something",
+    "headingHighlight": "Fresh",
+    "headingSuffix": "Tonight?",
+    "description": "Share your favorite dishes, delivery area, or group event details. Our kitchen desk will confirm your order, combo pricing, and exact delivery window right away.",
+    "info": [
+      {
+        "icon": "phone",
+        "label": "Order or WhatsApp",
+        "value": "+91 98450 77210",
+        "href": "tel:+919845077210"
+      },
+      {
+        "icon": "mail",
+        "label": "Email our kitchen",
+        "value": "orders@emberdash.in",
+        "href": "mailto:orders@emberdash.in"
+      },
+      {
+        "icon": "pin",
+        "label": "Flagship cloud kitchen",
+        "value": "18 Flamehouse Lane, Koramangala"
+      },
+      {
+        "icon": "clock",
+        "label": "Delivery hours",
+        "value": "Mon – Sun, 11:00 AM – 11:30 PM"
+      }
+    ],
+    "badge": "20% off your first combo order",
+    "form": {
+      "title": "Start Your Order or Catering Request",
+      "subtitle": "Tell us what you are craving and we will share live menu links and combo savings.",
+      "fields": {
+        "name": {
+          "label": "Full name",
+          "placeholder": "Your name"
+        },
+        "email": {
+          "label": "Email address",
+          "placeholder": "you@example.com"
+        },
+        "phone": {
+          "label": "Phone / WhatsApp",
+          "placeholder": "+91 98XXX XXXXX"
+        },
+        "service": {
+          "label": "Preferred kitchen",
+          "placeholder": "Select a kitchen",
+          "options": [
+            "Fire-Grilled Rice Bowls",
+            "Artisan Loaded Wraps",
+            "Smash Burgers & Brioche",
+            "Wok Asian Bowls & Ramen",
+            "Wood-Fired Flatbreads",
+            "Party Boxes & Catering"
+          ]
+        },
+        "message": {
+          "label": "Order details & area",
+          "placeholder": "Delivery neighborhood, spice level, preferred time, or guest count for catering…"
+        }
+      },
+      "submit": "Send Order Request",
+      "sending": "Sending…",
+      "privacyNote": "We only use your details to confirm your order and delivery slot.",
+      "errors": {
+        "required": "This field is required.",
+        "email": "Enter a valid email address.",
+        "submit": "Something went wrong while sending. Please try again."
+      },
+      "success": {
+        "title": "Order request received!",
+        "description": "Our EmberDash kitchen desk will reach out shortly with confirmation and your hot delivery ETA.",
+        "button": "Send another request"
+      }
+    }
+  }
+}

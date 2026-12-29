@@ -1,0 +1,66 @@
+{
+  "key": "EmberDashFAQ1",
+  "sectionType": "FAQ",
+  "folder": "faq",
+  "name": "EmberDashFAQ1",
+  "editorFields": [
+    "eyebrow",
+    "headingPrefix",
+    "headingHighlight",
+    "headingSuffix",
+    "description",
+    "items",
+    "supportTitle",
+    "supportDescription",
+    "supportButton",
+    "supportButtonHref"
+  ],
+  "defaultContent": {
+    "eyebrow": "Delivery FAQ",
+    "headingPrefix": "Everything Before Your",
+    "headingHighlight": "First",
+    "headingSuffix": "Order",
+    "description": "Quick answers on delivery speed, multi-kitchen carts, packaging, allergens, and group catering.",
+    "items": [
+      {
+        "id": "faq-speed",
+        "question": "How fast do orders arrive, and how do you keep food hot?",
+        "answer": "Most orders hit your doorstep in 22 to 28 minutes. Every dish is packed in vented, double-walled kraft cartons or separate broth cups and dispatched inside insulated thermal bags so crusts stay crisp and bowls stay piping hot."
+      },
+      {
+        "id": "faq-multi-kitchen",
+        "question": "Can I mix dishes from different kitchens in one order?",
+        "answer": "Yes! All six EmberDash kitchen concepts operate under one roof with synchronized firing times, so your smash burger, ramen bowl, and wood-fired flatbread all leave the kitchen together in a single delivery."
+      },
+      {
+        "id": "faq-dietary",
+        "question": "Do you offer vegetarian, vegan, or allergy-friendly meals?",
+        "answer": "Absolutely. Every kitchen clearly marks vegetarian, vegan, dairy-free, and high-protein dishes. We maintain separate prep zones and clearly list allergens when you note dietary needs in your order."
+      },
+      {
+        "id": "faq-hours",
+        "question": "What are your daily opening and late-night delivery hours?",
+        "answer": "EmberDash delivers 7 days a week from 11:00 AM to 11:30 PM. Selected smash burgers, loaded wraps, and dessert boxes stay open for late-night orders every Friday and Saturday."
+      },
+      {
+        "id": "faq-catering",
+        "question": "Can I pre-order party boxes or recurring office lunches?",
+        "answer": "Yes! We serve startups, studios, birthdays, and house gatherings for 10 to 150+ guests with custom multi-cuisine platters, GST invoicing, labeled eco boxes, and scheduled delivery windows."
+      },
+      {
+        "id": "faq-packaging",
+        "question": "Is your packaging eco-friendly and microwave-safe?",
+        "answer": "All bowls, wrap sleeves, and catering trays use FSC-certified recyclable kraft board with plant-based liners. Everything except our foil-lined crisp vents is safe for quick reheating."
+      },
+      {
+        "id": "faq-hygiene",
+        "question": "What food safety and kitchen hygiene standards do you follow?",
+        "answer": "Our flagship kitchen is FSSAI-certified with digital temperature checks, daily supplier audits, color-coded prep stations, RO-filtered cooking water, and tamper-evident seal stickers on every bag."
+      }
+    ],
+    "supportTitle": "Still have a question?",
+    "supportDescription": "Tell us your cravings, pin code, or event size—our kitchen desk replies fast.",
+    "supportButton": "Message Our Kitchen",
+    "supportButtonHref": "/#contact"
+  }
+}

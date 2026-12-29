@@ -1,0 +1,64 @@
+{
+  "key": "EmberDashHero1",
+  "sectionType": "Hero",
+  "folder": "hero",
+  "name": "EmberDashHero1",
+  "editorFields": [
+    "backgroundImage",
+    "backgroundAlt",
+    "headingLine1",
+    "headingLine2Prefix",
+    "headingHighlight",
+    "descriptionLine1",
+    "descriptionLine2",
+    "primaryButton",
+    "primaryButtonHref",
+    "features"
+  ],
+  "defaultContent": {
+    "backgroundImage": "assets/hero.webp",
+    "backgroundAlt": "Flame-grilled gourmet skewers, roasted sides, and signature dips over warm flatbread on a deep roasted espresso backdrop",
+    "headingLine1": "Flame-Grilled",
+    "headingLine2Prefix": "Dishes, Fast",
+    "headingHighlight": "Fresh",
+    "descriptionLine1": "Chef-crafted multi-cuisine meals cooked to order across 6 signature kitchens.",
+    "descriptionLine2": "Bold flavor, delivered piping hot.",
+    "primaryButton": "Order Now",
+    "primaryButtonHref": "/#contact",
+    "videoButton": "Kitchen Tour",
+    "videoModalTitle": "EmberDash — Flame-Grilled Dishes, Fast Fresh",
+    "videoModalDescription": "Step inside our multi-brand cloud kitchen where chefs sear, toss, bake, and seal every delivery order to arrive piping hot in 25 minutes.",
+    "videoModalCloseLabel": "Close video modal",
+    "videoPoster": "assets/hero.webp",
+    "features": [
+      {
+        "icon": "shield",
+        "title": "Chef-Led Kitchens",
+        "description": "Fresh Daily Prep",
+        "line1": "Chef-Led Kitchens",
+        "line2": "Fresh Daily Prep"
+      },
+      {
+        "icon": "flame",
+        "title": "Hot in 25 Mins",
+        "description": "Insulated Delivery",
+        "line1": "Hot in 25 Mins",
+        "line2": "Insulated Delivery"
+      },
+      {
+        "icon": "clock",
+        "title": "6 Global Cuisines",
+        "description": "In One Cart",
+        "line1": "6 Global Cuisines",
+        "line2": "In One Cart"
+      },
+      {
+        "icon": "home",
+        "title": "Eco Packaging",
+        "description": "Recyclable Kraft Boxes",
+        "line1": "Eco Packaging",
+        "line2": "Recyclable Kraft Boxes"
+      }
+    ]
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "key": "EmberDashAbout1",
+  "sectionType": "About",
+  "folder": "about",
+  "name": "EmberDashAbout1",
+  "editorFields": [
+    "eyebrow",
+    "headingPrefix",
+    "headingHighlight",
+    "headingSuffix",
+    "description",
+    "secondaryDescription",
+    "image",
+    "imageAlt",
+    "experienceNumber",
+    "experienceLabel",
+    "badgeTitle",
+    "badgeSubtitle",
+    "highlights",
+    "stats",
+    "primaryButton",
+    "primaryButtonHref",
+    "secondaryButton",
+    "secondaryButtonHref"
+  ],
+  "defaultContent": {
+    "eyebrow": "About EmberDash",
+    "headingPrefix": "Built for Bold",
+    "headingHighlight": "Flavor",
+    "headingSuffix": "and Modern Delivery",
+    "description": "EmberDash reimagines delivery food from the flame up. Instead of cramped dining rooms, we invest every square foot into commercial-grade grills, wood-fired ovens, dedicated wok stations, and smart heat-retention packaging.",
+    "secondaryDescription": "Whether you are craving a crisp smash burger at midnight, a nourishing rice bowl between meetings, or a curated spread for 80 guests, every plate leaves our pass hot, fresh, and consistently crafted.",
+    "image": "assets/about.webp",
+    "imageAlt": "EmberDash head chef plating a fresh dish beneath warm copper heat lamps in a spotless modern cloud kitchen",
+    "experienceNumber": "25m",
+    "experienceLabel": "Average Doorstep Hot Delivery",
+    "badgeTitle": "Cooked to Order",
+    "badgeSubtitle": "Zero microwaves · Fresh sauces",
+    "highlights": [
+      {
+        "icon": "flame",
+        "title": "Open-Flame Craft",
+        "description": "High-heat charcoal grills and deck ovens built for real restaurant char and crunch."
+      },
+      {
+        "icon": "leaf",
+        "title": "House-Made Sauces",
+        "description": "Every aioli, chili crisp, dressing, and marinade is blended fresh each morning."
+      },
+      {
+        "icon": "award",
+        "title": "Sealed Hot Transit",
+        "description": "Vented boxes and separate broth cups preserve crispness and ideal serving temp."
+      },
+      {
+        "icon": "sparkles",
+        "title": "Weekly Chef Drops",
+        "description": "Limited-edition seasonal specials launched every Friday across all six kitchens."
+      }
+    ],
+    "stats": [
+      {
+        "value": "18,000+",
+        "label": "Orders Monthly"
+      },
+      {
+        "value": "4.9",
+        "label": "Customer Rating"
+      },
+      {
+        "value": "65+",
+        "label": "Signature Dishes"
+      }
+    ],
+    "primaryButton": "Order a Meal",
+    "primaryButtonHref": "/#contact",
+    "secondaryButton": "Explore Kitchens",
+    "secondaryButtonHref": "/#services"
+  }
+}

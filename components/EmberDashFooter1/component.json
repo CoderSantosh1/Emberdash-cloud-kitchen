@@ -1,0 +1,164 @@
+{
+  "key": "EmberDashFooter1",
+  "sectionType": "Footer",
+  "folder": "footer",
+  "name": "EmberDashFooter1",
+  "editorFields": [
+    "logoImage",
+    "logoAlt",
+    "logoHref",
+    "tagline",
+    "description",
+    "cta",
+    "columns",
+    "contactTitle",
+    "contact",
+    "socialTitle",
+    "social"
+  ],
+  "defaultContent": {
+    "logo": "assets/logo.svg",
+    "logoImage": "assets/logo.svg",
+    "logoAlt": "EmberDash Kitchen",
+    "logoHref": "/",
+    "tagline": "Fire-Grilled. Delivered Fast.",
+    "description": "Chef-crafted multi-cuisine cloud kitchen delivering flame-grilled bowls, wraps, smash burgers, ramen, and wood-fired flatbreads piping hot in 25 minutes.",
+    "cta": {
+      "headingPrefix": "Ready for Hot,",
+      "headingHighlight": "Restaurant-Grade",
+      "headingSuffix": "Delivery?",
+      "description": "Order your first combo box now and get 20% off with priority insulated dispatch.",
+      "primaryButton": "Order Now",
+      "primaryButtonHref": "/#contact",
+      "secondaryButton": "Explore Kitchens",
+      "secondaryButtonHref": "/#services"
+    },
+    "columns": [
+      {
+        "title": "Quick Links",
+        "links": [
+          {
+            "name": "Home",
+            "href": "/"
+          },
+          {
+            "name": "About",
+            "href": "/#about"
+          },
+          {
+            "name": "Kitchens",
+            "href": "/#services"
+          },
+          {
+            "name": "Menu",
+            "href": "/#gallery"
+          },
+          {
+            "name": "Reviews",
+            "href": "/#testimonial"
+          },
+          {
+            "name": "Contact",
+            "href": "/#contact"
+          }
+        ]
+      },
+      {
+        "title": "Our Kitchens",
+        "links": [
+          {
+            "name": "Fire-Grilled Rice Bowls",
+            "href": "/#services"
+          },
+          {
+            "name": "Artisan Loaded Wraps",
+            "href": "/#services"
+          },
+          {
+            "name": "Smash Burgers & Brioche",
+            "href": "/#services"
+          },
+          {
+            "name": "Wok Asian Bowls & Ramen",
+            "href": "/#services"
+          },
+          {
+            "name": "Wood-Fired Flatbreads",
+            "href": "/#services"
+          },
+          {
+            "name": "Party Boxes & Catering",
+            "href": "/#services"
+          }
+        ]
+      }
+    ],
+    "contactTitle": "Get in Touch",
+    "contact": [
+      {
+        "icon": "phone",
+        "label": "Order or WhatsApp",
+        "value": "+91 98450 77210",
+        "href": "tel:+919845077210"
+      },
+      {
+        "icon": "mail",
+        "label": "Email our kitchen",
+        "value": "orders@emberdash.in",
+        "href": "mailto:orders@emberdash.in"
+      },
+      {
+        "icon": "pin",
+        "label": "Flagship cloud kitchen",
+        "value": "18 Flamehouse Lane, Koramangala"
+      },
+      {
+        "icon": "clock",
+        "label": "Delivery hours",
+        "value": "Mon – Sun, 11:00 AM – 11:30 PM"
+      }
+    ],
+    "socialTitle": "Follow us",
+    "social": [
+      {
+        "name": "Instagram",
+        "icon": "instagram",
+        "href": "https://www.instagram.com"
+      },
+      {
+        "name": "Facebook",
+        "icon": "facebook",
+        "href": "https://www.facebook.com"
+      },
+      {
+        "name": "Pinterest",
+        "icon": "pinterest",
+        "href": "https://www.pinterest.com"
+      },
+      {
+        "name": "YouTube",
+        "icon": "youtube",
+        "href": "https://www.youtube.com"
+      }
+    ],
+    "bottomBar": {
+      "copyright": "© 2026 EmberDash Kitchen. All rights reserved.",
+      "poweredBy": {
+        "prefix": "Powered by",
+        "name": "Lestow",
+        "href": "https://lestow.com"
+      },
+      "links": [
+        {
+          "name": "",
+          "href": ""
+        },
+        {
+          "name": "",
+          "href": ""
+        }
+      ],
+      "backToTopLabel": "Back to top"
+    }
+  }
+}

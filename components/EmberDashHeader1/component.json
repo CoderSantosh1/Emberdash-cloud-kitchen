@@ -1,0 +1,43 @@
+{
+  "key": "EmberDashHeader1",
+  "sectionType": "Header",
+  "folder": "header",
+  "name": "EmberDashHeader1",
+  "editorFields": [
+    "logoImage",
+    "logoAlt",
+    "links",
+    "button",
+    "buttonHref"
+  ],
+  "defaultContent": {
+    "logo": "assets/logo.svg",
+    "logoImage": "assets/logo.svg",
+    "logoAlt": "EmberDash Kitchen",
+    "links": [
+      {
+        "name": "Home",
+        "href": "/",
+        "active": true
+      },
+      {
+        "name": "About",
+        "href": "/#about"
+      },
+      {
+        "name": "Kitchens",
+        "href": "/#services"
+      },
+      {
+        "name": "Menu",
+        "href": "/#gallery"
+      },
+      {
+        "name": "Reviews",
+        "href": "/#testimonial"
+      }
+    ],
+    "button": "Order Now",
+    "buttonHref": "/#contact"
+  }
+}

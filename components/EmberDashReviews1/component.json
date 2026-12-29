@@ -1,0 +1,128 @@
+{
+  "key": "EmberDashReviews1",
+  "sectionType": "Reviews",
+  "folder": "reviews",
+  "name": "EmberDashReviews1",
+  "editorFields": [
+    "eyebrow",
+    "headingPrefix",
+    "headingHighlight",
+    "headingSuffix",
+    "description",
+    "rating",
+    "items"
+  ],
+  "defaultContent": {
+    "eyebrow": "Guest Reviews",
+    "headingPrefix": "Crave-Worthy Bites,",
+    "headingHighlight": "Happy",
+    "headingSuffix": "Foodies",
+    "description": "Late-night regulars, busy teams, and weekend hosts share why EmberDash is their go-to delivery kitchen.",
+    "rating": {
+      "score": 4.9,
+      "outOf": 5,
+      "label": "Average diner rating",
+      "basedOn": "Based on 6,200+ verified orders",
+      "starsLabel": "out of 5 stars"
+    },
+    "breakdown": [
+      {
+        "stars": 5,
+        "percent": 94
+      },
+      {
+        "stars": 4,
+        "percent": 4
+      },
+      {
+        "stars": 3,
+        "percent": 1
+      },
+      {
+        "stars": 2,
+        "percent": 1
+      },
+      {
+        "stars": 1,
+        "percent": 0
+      }
+    ],
+    "highlights": [
+      {
+        "value": "25 min",
+        "label": "Avg. hot delivery"
+      },
+      {
+        "value": "97%",
+        "label": "Repeat customers"
+      }
+    ],
+    "sliderLabel": "Guest reviews",
+    "prevLabel": "Previous review",
+    "nextLabel": "Next review",
+    "selectLabel": "Show review from",
+    "autoplayMs": 6500,
+    "items": [
+      {
+        "id": "review-karan-malhotra",
+        "name": "Karan Malhotra",
+        "role": "Design Lead, Koramangala",
+        "service": "Smash Burgers & Brioche",
+        "rating": 5,
+        "date": "December 2026",
+        "quote": "Finally a delivery burger that doesn't arrive steamed and soggy. The brioche stays pillowy, the edges are lacy and crisp, and that ember sauce is unreal."
+      },
+      {
+        "id": "review-priya-nair",
+        "name": "Priya Nair",
+        "role": "Marketing Head, Indiranagar",
+        "service": "Fire-Grilled Rice Bowls",
+        "rating": 5,
+        "date": "November 2026",
+        "quote": "Our whole team orders from EmberDash twice a week because everyone can grab what they want—bowls, ramen, wraps—in a single hot delivery right on schedule."
+      },
+      {
+        "id": "review-devika-sen",
+        "name": "Devika Sen",
+        "role": "Software Engineer, HSR Layout",
+        "service": "Wok Asian Bowls & Ramen",
+        "rating": 5,
+        "date": "October 2026",
+        "quote": "Packing the ramen broth separately is a game changer. Five minutes after the rider rings, it tastes straight out of a bustling noodle bar."
+      },
+      {
+        "id": "review-arjun-verma",
+        "name": "Arjun Verma",
+        "role": "Producer, Bellandur",
+        "service": "Wood-Fired Flatbreads",
+        "rating": 5,
+        "date": "September 2026",
+        "quote": "The blistered sourdough crust actually has chew and char even after a 20-minute ride. Hands down our Friday night staple."
+      },
+      {
+        "id": "review-rhea-kapoor",
+        "name": "Rhea Kapoor",
+        "role": "Founder, Richmond Town",
+        "service": "Party Boxes & Catering",
+        "rating": 5,
+        "date": "August 2026",
+        "quote": "Booked party boxes for 45 guests during our product launch. Labels were crisp, dips stayed chilled, hot mains stayed steaming, and zero stress on our end."
+      },
+      {
+        "id": "review-kabir-sharma",
+        "name": "Kabir Sharma",
+        "role": "Content Creator, JP Nagar",
+        "service": "Artisan Loaded Wraps",
+        "rating": 4,
+        "date": "July 2026",
+        "quote": "Generous fillings, bright house slaw, and seriously bold smoky seasoning. The toasted wrap holds together cleanly from first bite to last."
+      }
+    ],
+    "ctaHeading": "Ready to taste restaurant-grade delivery at home?",
+    "ctaDescription": "Place your first combo order today and enjoy 20% off with priority insulated delivery.",
+    "primaryButton": "Order Now",
+    "primaryButtonHref": "/#contact",
+    "secondaryButton": "View All Kitchens",
+    "secondaryButtonHref": "/#services"
+  }
+}

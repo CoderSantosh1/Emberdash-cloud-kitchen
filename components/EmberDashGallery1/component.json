@@ -1,0 +1,89 @@
+{
+  "key": "EmberDashGallery1",
+  "sectionType": "Gallery",
+  "folder": "gallery",
+  "name": "EmberDashGallery1",
+  "editorFields": [
+    "eyebrow",
+    "headingPrefix",
+    "headingHighlight",
+    "headingSuffix",
+    "description",
+    "viewProjectLabel",
+    "closeModalLabel",
+    "prevModalLabel",
+    "nextModalLabel",
+    "secondaryButton",
+    "secondaryButtonHref",
+    "items"
+  ],
+  "defaultContent": {
+    "eyebrow": "Our Kitchen Showcase",
+    "headingPrefix": "Six Concepts, One",
+    "headingHighlight": "Fiery",
+    "headingSuffix": "Standard",
+    "description": "Take a closer look at our bestselling dishes—engineered for crisp texture, vivid flavor, and flawless doorstep arrival every single time.",
+    "viewProjectLabel": "View Dish",
+    "closeModalLabel": "Close dish preview",
+    "prevModalLabel": "Previous dish",
+    "nextModalLabel": "Next dish",
+    "secondaryButton": "Explore Kitchens",
+    "secondaryButtonHref": "/#services",
+    "items": [
+      {
+        "title": "Fire-Grilled Rice Bowls",
+        "tag": "Most Popular",
+        "description": "Char-grilled spiced paneer or herb chicken over aromatic jasmine rice with roasted corn, avocado, crisp veggies, and saffron aioli.",
+        "href": "/#contact",
+        "linkText": "Order Rice Bowls",
+        "image": "assets/service-1.webp",
+        "imageAlt": "Fire-Grilled Rice Bowls"
+      },
+      {
+        "title": "Artisan Loaded Wraps",
+        "tag": "Best Seller",
+        "description": "Flaky griddled flatbreads stuffed with smoky fillings, pickled slaw, crisp greens, and house-whisked chipotle crema.",
+        "href": "/#contact",
+        "linkText": "Order Loaded Wraps",
+        "image": "assets/service-2.webp",
+        "imageAlt": "Artisan Loaded Wraps"
+      },
+      {
+        "title": "Smash Burgers & Brioche",
+        "tag": "Late Night Hit",
+        "description": "Seared double-stack patties with lacy caramelized edges, aged cheddar, house pickles, and smoky ember sauce on toasted brioche.",
+        "href": "/#contact",
+        "linkText": "Order Smash Burgers",
+        "image": "assets/service-3.webp",
+        "imageAlt": "Smash Burgers & Brioche"
+      },
+      {
+        "title": "Wok Asian Bowls & Ramen",
+        "tag": "Spicy Pick",
+        "description": "Slow-simmered savory broth ramen and smoky wok-tossed noodles with crisp greens, soft-boiled eggs, sesame, and roasted chili oil.",
+        "href": "/#contact",
+        "linkText": "Order Asian Bowls",
+        "image": "assets/service-4.webp",
+        "imageAlt": "Wok Asian Bowls & Ramen"
+      },
+      {
+        "title": "Wood-Fired Flatbreads",
+        "tag": "Chef's Choice",
+        "description": "Naturally fermented blistered sourdough crusts topped with crushed San Marzano tomatoes, fresh mozzarella, and aromatic basil.",
+        "href": "/#contact",
+        "linkText": "Order Flatbreads",
+        "image": "assets/service-5.webp",
+        "imageAlt": "Wood-Fired Flatbreads"
+      },
+      {
+        "title": "Party Boxes & Catering",
+        "tag": "Group Bundles",
+        "description": "Curated multi-cuisine spreads with hot chafing trays, dips, wraps, sliders, and desserts tailored for office lunches and house parties.",
+        "href": "/#contact",
+        "linkText": "Plan Group Order",
+        "image": "assets/service-6.webp",
+        "imageAlt": "Party Boxes & Catering"
+      }
+    ]
+  }
+}

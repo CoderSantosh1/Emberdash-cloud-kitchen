@@ -1,0 +1,126 @@
+{
+  "key": "EmberDashServices1",
+  "sectionType": "Services",
+  "folder": "services",
+  "name": "EmberDashServices1",
+  "editorFields": [
+    "eyebrow",
+    "headingPrefix",
+    "headingHighlight",
+    "headingSuffix",
+    "description",
+    "items",
+    "ctaHeading",
+    "ctaDescription",
+    "ctaButton",
+    "ctaButtonHref",
+    "ctaSecondaryButton",
+    "ctaSecondaryButtonHref"
+  ],
+  "defaultContent": {
+    "eyebrow": "Our Cloud Kitchens",
+    "headingPrefix": "Six Signature",
+    "headingHighlight": "Kitchens",
+    "headingSuffix": "Under One Roof",
+    "description": "Mix and match fire-grilled bowls, artisan wraps, smash burgers, ramen, and sourdough flatbreads in one effortless order—all arriving together, piping hot.",
+    "items": [
+      {
+        "icon": "bowls",
+        "tag": "Most Popular",
+        "featured": true,
+        "title": "Fire-Grilled Rice Bowls",
+        "description": "Char-grilled spiced paneer or herb chicken over aromatic jasmine rice with roasted corn, avocado, crisp veggies, and saffron aioli.",
+        "points": [
+          "Customizable spice & grain base",
+          "Packed hot in recyclable kraft bowls"
+        ],
+        "linkText": "Order Rice Bowls",
+        "href": "/#contact",
+        "image": "assets/service-1.webp",
+        "imageAlt": "Colorful fire-grilled protein rice bowl with fresh vegetables, corn, herbs, and boiled eggs in a kraft delivery bowl",
+        "detail": "20–25 min · High protein"
+      },
+      {
+        "icon": "wraps",
+        "tag": "Best Seller",
+        "title": "Artisan Loaded Wraps",
+        "description": "Flaky griddled flatbreads stuffed with smoky fillings, pickled slaw, crisp greens, and house-whisked chipotle crema.",
+        "points": [
+          "Toasted fresh to stay crisp in transit",
+          "Pair with spiced fries & cold brew"
+        ],
+        "linkText": "Order Loaded Wraps",
+        "href": "/#contact",
+        "image": "assets/service-2.webp",
+        "imageAlt": "Two artisan toasted wraps halved showing vibrant filling, fresh herbs, purple slaw, and spices",
+        "detail": "18–22 min · Crispy finish"
+      },
+      {
+        "icon": "burgers",
+        "tag": "Late Night Hit",
+        "title": "Smash Burgers & Brioche",
+        "description": "Seared double-stack patties with lacy caramelized edges, aged cheddar, house pickles, and smoky ember sauce on toasted brioche.",
+        "points": [
+          "Zero-soggy vented burger cartons",
+          "Available daily until 11:30 PM"
+        ],
+        "linkText": "Order Smash Burgers",
+        "href": "/#contact",
+        "image": "assets/service-3.webp",
+        "imageAlt": "Double gourmet smash burger on golden toasted brioche bun with melted cheddar, pickles, and signature sauce",
+        "detail": "20–25 min · Aged cheddar"
+      },
+      {
+        "icon": "noodles",
+        "tag": "Spicy Pick",
+        "title": "Wok Asian Bowls & Ramen",
+        "description": "Slow-simmered savory broth ramen and smoky wok-tossed noodles with crisp greens, soft-boiled eggs, sesame, and roasted chili oil.",
+        "points": [
+          "Broth & noodles sealed separately",
+          "Freshly hand-pulled noodle texture"
+        ],
+        "linkText": "Order Asian Bowls",
+        "href": "/#contact",
+        "image": "assets/service-4.webp",
+        "imageAlt": "Steaming Asian ramen noodle bowl garnished with prawns, soft-boiled eggs, snow peas, and black sesame",
+        "detail": "22–28 min · Chili garlic"
+      },
+      {
+        "icon": "flatbread",
+        "tag": "Chef's Choice",
+        "title": "Wood-Fired Flatbreads",
+        "description": "Naturally fermented blistered sourdough crusts topped with crushed San Marzano tomatoes, fresh mozzarella, and aromatic basil.",
+        "points": [
+          "48-hour cold-proofed artisan dough",
+          "Corrugated heat-lock pizza boxes"
+        ],
+        "linkText": "Order Flatbreads",
+        "href": "/#contact",
+        "image": "assets/service-5.webp",
+        "imageAlt": "Wood-fired blistered sourdough margherita flatbread pizza topped with melted mozzarella and fresh basil",
+        "detail": "25–30 min · Sourdough crust"
+      },
+      {
+        "icon": "party",
+        "tag": "Group Bundles",
+        "title": "Party Boxes & Catering",
+        "description": "Curated multi-cuisine spreads with hot chafing trays, dips, wraps, sliders, and desserts tailored for office lunches and house parties.",
+        "points": [
+          "Serves 10 to 150+ guests effortlessly",
+          "GST billing & scheduled drop-offs"
+        ],
+        "linkText": "Plan Group Order",
+        "href": "/#contact",
+        "image": "assets/service-6.webp",
+        "imageAlt": "Polished catering chafing platters filled with freshly prepared hot dishes arranged for group dining",
+        "detail": "10–150 guests · Hot setup"
+      }
+    ],
+    "ctaHeading": "Planning a team lunch, watch party, or weekend feast?",
+    "ctaDescription": "Get 20% off your first combo order or request a custom group menu tailored to your guests.",
+    "ctaButton": "Order Combo Box",
+    "ctaButtonHref": "/#contact",
+    "ctaSecondaryButton": "Browse Full Menu",
+    "ctaSecondaryButtonHref": "/#gallery"
+  }
+}

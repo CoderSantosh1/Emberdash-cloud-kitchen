@@ -1,0 +1,23 @@
+Lestow Theme Upload package (cloned for Cloud Kitchen)
+Source template key: swaadbox-tiffin-export
+Theme key: emberdash-kitchen
+Theme title: EmberDash Kitchen
+Category: food-beverage
+Prefix rename: SwaadBox -> EmberDash
+Component renames:
+  - EmberDashHeader1
+  - EmberDashHero1
+  - EmberDashAbout1
+  - EmberDashServices1
+  - EmberDashGallery1
+  - EmberDashReviews1
+  - EmberDashFAQ1
+  - EmberDashContact1
+  - EmberDashFooter1
+Lib helper: emberDashAssets.ts (replaces swaadBoxAssets.ts)
+Fonts: Bricolage Grotesque (heading), Manrope (body/button), Bebas Neue (condensed)
+Palette: Deep Tandoor Crimson (#6B1D14 / #45140C) + Warm Saffron Amber (#F4A236)
+Validation: All 9 component.json files include populated defaultContent matching PACK_DEFAULTS, theme.json, and content.json.
+Assets: Stored locally in assets/ (logo.svg, hero.webp, about.webp, service-1..6.webp, preview.jpg).
+
+Note: Exclude node_modules, dist, package.json, and lockfiles when pushing to GitHub (.gitignore included).

@@ -1,0 +1,791 @@
+{
+  "key": "emberdash-kitchen",
+  "title": "EmberDash Kitchen",
+  "type": "Single Page Website",
+  "categorySlug": "food-beverage",
+  "previewDescription": "Chef-crafted multi-cuisine cloud kitchen delivering flame-grilled bowls, wraps, smash burgers, ramen, and wood-fired flatbreads piping hot in 25 minutes.",
+  "pages": [
+    {
+      "id": "home",
+      "label": "Home",
+      "sections": [
+        "Header",
+        "Hero",
+        "About",
+        "Services",
+        "Gallery",
+        "Reviews",
+        "FAQ",
+        "Contact",
+        "Footer"
+      ],
+      "sectionType": "Home"
+    }
+  ],
+  "homeSectionOrder": [
+    "Header",
+    "Hero",
+    "About",
+    "Services",
+    "Gallery",
+    "Reviews",
+    "FAQ",
+    "Contact",
+    "Footer"
+  ],
+  "sectionVariants": {
+    "Header": "EmberDashHeader1",
+    "Hero": "EmberDashHero1",
+    "About": "EmberDashAbout1",
+    "Services": "EmberDashServices1",
+    "Gallery": "EmberDashGallery1",
+    "Reviews": "EmberDashReviews1",
+    "FAQ": "EmberDashFAQ1",
+    "Contact": "EmberDashContact1",
+    "Footer": "EmberDashFooter1"
+  },
+  "variables": {
+    "--hero-bg": "#6B1D14",
+    "--font-body": "'Manrope', Arial, Helvetica, sans-serif",
+    "--font-sans": "var(--font-body)",
+    "--header-bg": "#45140C",
+    "--background": "#ffffff",
+    "--color-navy": "#1F1412",
+    "--color-text": "#1F1412",
+    "--foreground": "#1F1412",
+    "--hero-title": "#ffffff",
+    "--primary-bg": "#6B1D14",
+    "--color-brand": "#6B1D14",
+    "--color-muted": "#6B5852",
+    "--color-white": "#ffffff",
+    "--font-button": "'Manrope', Arial, Helvetica, sans-serif",
+    "--header-text": "#ffffff",
+    "--color-accent": "#F4A236",
+    "--font-heading": "'Bricolage Grotesque', 'Manrope', sans-serif",
+    "--primary-text": "#ffffff",
+    "--secondary-bg": "#F4A236",
+    "--color-heading": "#1F1412",
+    "--color-primary": "#6B1D14",
+    "--color-lavender": "#FDF9F6",
+    "--secondary-text": "#1F1412",
+    "--color-background": "#ffffff",
+    "--color-foreground": "#1F1412",
+    "--color-text-light": "#6B5852",
+    "--color-primary-dark": "#45140C",
+    "--color-primary-light": "#C44D2B",
+    "packageContent": {
+      "sections": {
+        "Header": {
+          "EmberDashHeader1": {
+            "logo": "assets/logo.svg",
+            "logoImage": "assets/logo.svg",
+            "logoAlt": "EmberDash Kitchen",
+            "links": [
+              {
+                "name": "Home",
+                "href": "/",
+                "active": true
+              },
+              {
+                "name": "About",
+                "href": "/#about"
+              },
+              {
+                "name": "Kitchens",
+                "href": "/#services"
+              },
+              {
+                "name": "Menu",
+                "href": "/#gallery"
+              },
+              {
+                "name": "Reviews",
+                "href": "/#testimonial"
+              }
+            ],
+            "button": "Order Now",
+            "buttonHref": "/#contact"
+          }
+        },
+        "Hero": {
+          "EmberDashHero1": {
+            "backgroundImage": "assets/hero.webp",
+            "backgroundAlt": "Flame-grilled gourmet skewers, roasted sides, and signature dips over warm flatbread on a deep roasted espresso backdrop",
+            "headingLine1": "Flame-Grilled",
+            "headingLine2Prefix": "Dishes, Fast",
+            "headingHighlight": "Fresh",
+            "descriptionLine1": "Chef-crafted multi-cuisine meals cooked to order across 6 signature kitchens.",
+            "descriptionLine2": "Bold flavor, delivered piping hot.",
+            "primaryButton": "Order Now",
+            "primaryButtonHref": "/#contact",
+            "videoButton": "Kitchen Tour",
+            "videoModalTitle": "EmberDash — Flame-Grilled Dishes, Fast Fresh",
+            "videoModalDescription": "Step inside our multi-brand cloud kitchen where chefs sear, toss, bake, and seal every delivery order to arrive piping hot in 25 minutes.",
+            "videoModalCloseLabel": "Close video modal",
+            "videoPoster": "assets/hero.webp",
+            "features": [
+              {
+                "icon": "shield",
+                "title": "Chef-Led Kitchens",
+                "description": "Fresh Daily Prep",
+                "line1": "Chef-Led Kitchens",
+                "line2": "Fresh Daily Prep"
+              },
+              {
+                "icon": "flame",
+                "title": "Hot in 25 Mins",
+                "description": "Insulated Delivery",
+                "line1": "Hot in 25 Mins",
+                "line2": "Insulated Delivery"
+              },
+              {
+                "icon": "clock",
+                "title": "6 Global Cuisines",
+                "description": "In One Cart",
+                "line1": "6 Global Cuisines",
+                "line2": "In One Cart"
+              },
+              {
+                "icon": "home",
+                "title": "Eco Packaging",
+                "description": "Recyclable Kraft Boxes",
+                "line1": "Eco Packaging",
+                "line2": "Recyclable Kraft Boxes"
+              }
+            ]
+          }
+        },
+        "About": {
+          "EmberDashAbout1": {
+            "eyebrow": "About EmberDash",
+            "headingPrefix": "Built for Bold",
+            "headingHighlight": "Flavor",
+            "headingSuffix": "and Modern Delivery",
+            "description": "EmberDash reimagines delivery food from the flame up. Instead of cramped dining rooms, we invest every square foot into commercial-grade grills, wood-fired ovens, dedicated wok stations, and smart heat-retention packaging.",
+            "secondaryDescription": "Whether you are craving a crisp smash burger at midnight, a nourishing rice bowl between meetings, or a curated spread for 80 guests, every plate leaves our pass hot, fresh, and consistently crafted.",
+            "image": "assets/about.webp",
+            "imageAlt": "EmberDash head chef plating a fresh dish beneath warm copper heat lamps in a spotless modern cloud kitchen",
+            "experienceNumber": "25m",
+            "experienceLabel": "Average Doorstep Hot Delivery",
+            "badgeTitle": "Cooked to Order",
+            "badgeSubtitle": "Zero microwaves · Fresh sauces",
+            "highlights": [
+              {
+                "icon": "flame",
+                "title": "Open-Flame Craft",
+                "description": "High-heat charcoal grills and deck ovens built for real restaurant char and crunch."
+              },
+              {
+                "icon": "leaf",
+                "title": "House-Made Sauces",
+                "description": "Every aioli, chili crisp, dressing, and marinade is blended fresh each morning."
+              },
+              {
+                "icon": "award",
+                "title": "Sealed Hot Transit",
+                "description": "Vented boxes and separate broth cups preserve crispness and ideal serving temp."
+              },
+              {
+                "icon": "sparkles",
+                "title": "Weekly Chef Drops",
+                "description": "Limited-edition seasonal specials launched every Friday across all six kitchens."
+              }
+            ],
+            "stats": [
+              {
+                "value": "18,000+",
+                "label": "Orders Monthly"
+              },
+              {
+                "value": "4.9",
+                "label": "Customer Rating"
+              },
+              {
+                "value": "65+",
+                "label": "Signature Dishes"
+              }
+            ],
+            "primaryButton": "Order a Meal",
+            "primaryButtonHref": "/#contact",
+            "secondaryButton": "Explore Kitchens",
+            "secondaryButtonHref": "/#services"
+          }
+        },
+        "Services": {
+          "EmberDashServices1": {
+            "eyebrow": "Our Cloud Kitchens",
+            "headingPrefix": "Six Signature",
+            "headingHighlight": "Kitchens",
+            "headingSuffix": "Under One Roof",
+            "description": "Mix and match fire-grilled bowls, artisan wraps, smash burgers, ramen, and sourdough flatbreads in one effortless order—all arriving together, piping hot.",
+            "items": [
+              {
+                "icon": "bowls",
+                "tag": "Most Popular",
+                "featured": true,
+                "title": "Fire-Grilled Rice Bowls",
+                "description": "Char-grilled spiced paneer or herb chicken over aromatic jasmine rice with roasted corn, avocado, crisp veggies, and saffron aioli.",
+                "points": [
+                  "Customizable spice & grain base",
+                  "Packed hot in recyclable kraft bowls"
+                ],
+                "linkText": "Order Rice Bowls",
+                "href": "/#contact",
+                "image": "assets/service-1.webp",
+                "imageAlt": "Colorful fire-grilled protein rice bowl with fresh vegetables, corn, herbs, and boiled eggs in a kraft delivery bowl",
+                "detail": "20–25 min · High protein"
+              },
+              {
+                "icon": "wraps",
+                "tag": "Best Seller",
+                "title": "Artisan Loaded Wraps",
+                "description": "Flaky griddled flatbreads stuffed with smoky fillings, pickled slaw, crisp greens, and house-whisked chipotle crema.",
+                "points": [
+                  "Toasted fresh to stay crisp in transit",
+                  "Pair with spiced fries & cold brew"
+                ],
+                "linkText": "Order Loaded Wraps",
+                "href": "/#contact",
+                "image": "assets/service-2.webp",
+                "imageAlt": "Two artisan toasted wraps halved showing vibrant filling, fresh herbs, purple slaw, and spices",
+                "detail": "18–22 min · Crispy finish"
+              },
+              {
+                "icon": "burgers",
+                "tag": "Late Night Hit",
+                "title": "Smash Burgers & Brioche",
+                "description": "Seared double-stack patties with lacy caramelized edges, aged cheddar, house pickles, and smoky ember sauce on toasted brioche.",
+                "points": [
+                  "Zero-soggy vented burger cartons",
+                  "Available daily until 11:30 PM"
+                ],
+                "linkText": "Order Smash Burgers",
+                "href": "/#contact",
+                "image": "assets/service-3.webp",
+                "imageAlt": "Double gourmet smash burger on golden toasted brioche bun with melted cheddar, pickles, and signature sauce",
+                "detail": "20–25 min · Aged cheddar"
+              },
+              {
+                "icon": "noodles",
+                "tag": "Spicy Pick",
+                "title": "Wok Asian Bowls & Ramen",
+                "description": "Slow-simmered savory broth ramen and smoky wok-tossed noodles with crisp greens, soft-boiled eggs, sesame, and roasted chili oil.",
+                "points": [
+                  "Broth & noodles sealed separately",
+                  "Freshly hand-pulled noodle texture"
+                ],
+                "linkText": "Order Asian Bowls",
+                "href": "/#contact",
+                "image": "assets/service-4.webp",
+                "imageAlt": "Steaming Asian ramen noodle bowl garnished with prawns, soft-boiled eggs, snow peas, and black sesame",
+                "detail": "22–28 min · Chili garlic"
+              },
+              {
+                "icon": "flatbread",
+                "tag": "Chef's Choice",
+                "title": "Wood-Fired Flatbreads",
+                "description": "Naturally fermented blistered sourdough crusts topped with crushed San Marzano tomatoes, fresh mozzarella, and aromatic basil.",
+                "points": [
+                  "48-hour cold-proofed artisan dough",
+                  "Corrugated heat-lock pizza boxes"
+                ],
+                "linkText": "Order Flatbreads",
+                "href": "/#contact",
+                "image": "assets/service-5.webp",
+                "imageAlt": "Wood-fired blistered sourdough margherita flatbread pizza topped with melted mozzarella and fresh basil",
+                "detail": "25–30 min · Sourdough crust"
+              },
+              {
+                "icon": "party",
+                "tag": "Group Bundles",
+                "title": "Party Boxes & Catering",
+                "description": "Curated multi-cuisine spreads with hot chafing trays, dips, wraps, sliders, and desserts tailored for office lunches and house parties.",
+                "points": [
+                  "Serves 10 to 150+ guests effortlessly",
+                  "GST billing & scheduled drop-offs"
+                ],
+                "linkText": "Plan Group Order",
+                "href": "/#contact",
+                "image": "assets/service-6.webp",
+                "imageAlt": "Polished catering chafing platters filled with freshly prepared hot dishes arranged for group dining",
+                "detail": "10–150 guests · Hot setup"
+              }
+            ],
+            "ctaHeading": "Planning a team lunch, watch party, or weekend feast?",
+            "ctaDescription": "Get 20% off your first combo order or request a custom group menu tailored to your guests.",
+            "ctaButton": "Order Combo Box",
+            "ctaButtonHref": "/#contact",
+            "ctaSecondaryButton": "Browse Full Menu",
+            "ctaSecondaryButtonHref": "/#gallery"
+          }
+        },
+        "Gallery": {
+          "EmberDashGallery1": {
+            "eyebrow": "Our Kitchen Showcase",
+            "headingPrefix": "Six Concepts, One",
+            "headingHighlight": "Fiery",
+            "headingSuffix": "Standard",
+            "description": "Take a closer look at our bestselling dishes—engineered for crisp texture, vivid flavor, and flawless doorstep arrival every single time.",
+            "viewProjectLabel": "View Dish",
+            "closeModalLabel": "Close dish preview",
+            "prevModalLabel": "Previous dish",
+            "nextModalLabel": "Next dish",
+            "secondaryButton": "Explore Kitchens",
+            "secondaryButtonHref": "/#services",
+            "items": [
+              {
+                "title": "Fire-Grilled Rice Bowls",
+                "tag": "Most Popular",
+                "description": "Char-grilled spiced paneer or herb chicken over aromatic jasmine rice with roasted corn, avocado, crisp veggies, and saffron aioli.",
+                "href": "/#contact",
+                "linkText": "Order Rice Bowls",
+                "image": "assets/service-1.webp",
+                "imageAlt": "Fire-Grilled Rice Bowls"
+              },
+              {
+                "title": "Artisan Loaded Wraps",
+                "tag": "Best Seller",
+                "description": "Flaky griddled flatbreads stuffed with smoky fillings, pickled slaw, crisp greens, and house-whisked chipotle crema.",
+                "href": "/#contact",
+                "linkText": "Order Loaded Wraps",
+                "image": "assets/service-2.webp",
+                "imageAlt": "Artisan Loaded Wraps"
+              },
+              {
+                "title": "Smash Burgers & Brioche",
+                "tag": "Late Night Hit",
+                "description": "Seared double-stack patties with lacy caramelized edges, aged cheddar, house pickles, and smoky ember sauce on toasted brioche.",
+                "href": "/#contact",
+                "linkText": "Order Smash Burgers",
+                "image": "assets/service-3.webp",
+                "imageAlt": "Smash Burgers & Brioche"
+              },
+              {
+                "title": "Wok Asian Bowls & Ramen",
+                "tag": "Spicy Pick",
+                "description": "Slow-simmered savory broth ramen and smoky wok-tossed noodles with crisp greens, soft-boiled eggs, sesame, and roasted chili oil.",
+                "href": "/#contact",
+                "linkText": "Order Asian Bowls",
+                "image": "assets/service-4.webp",
+                "imageAlt": "Wok Asian Bowls & Ramen"
+              },
+              {
+                "title": "Wood-Fired Flatbreads",
+                "tag": "Chef's Choice",
+                "description": "Naturally fermented blistered sourdough crusts topped with crushed San Marzano tomatoes, fresh mozzarella, and aromatic basil.",
+                "href": "/#contact",
+                "linkText": "Order Flatbreads",
+                "image": "assets/service-5.webp",
+                "imageAlt": "Wood-Fired Flatbreads"
+              },
+              {
+                "title": "Party Boxes & Catering",
+                "tag": "Group Bundles",
+                "description": "Curated multi-cuisine spreads with hot chafing trays, dips, wraps, sliders, and desserts tailored for office lunches and house parties.",
+                "href": "/#contact",
+                "linkText": "Plan Group Order",
+                "image": "assets/service-6.webp",
+                "imageAlt": "Party Boxes & Catering"
+              }
+            ]
+          }
+        },
+        "Reviews": {
+          "EmberDashReviews1": {
+            "eyebrow": "Guest Reviews",
+            "headingPrefix": "Crave-Worthy Bites,",
+            "headingHighlight": "Happy",
+            "headingSuffix": "Foodies",
+            "description": "Late-night regulars, busy teams, and weekend hosts share why EmberDash is their go-to delivery kitchen.",
+            "rating": {
+              "score": 4.9,
+              "outOf": 5,
+              "label": "Average diner rating",
+              "basedOn": "Based on 6,200+ verified orders",
+              "starsLabel": "out of 5 stars"
+            },
+            "breakdown": [
+              {
+                "stars": 5,
+                "percent": 94
+              },
+              {
+                "stars": 4,
+                "percent": 4
+              },
+              {
+                "stars": 3,
+                "percent": 1
+              },
+              {
+                "stars": 2,
+                "percent": 1
+              },
+              {
+                "stars": 1,
+                "percent": 0
+              }
+            ],
+            "highlights": [
+              {
+                "value": "25 min",
+                "label": "Avg. hot delivery"
+              },
+              {
+                "value": "97%",
+                "label": "Repeat customers"
+              }
+            ],
+            "sliderLabel": "Guest reviews",
+            "prevLabel": "Previous review",
+            "nextLabel": "Next review",
+            "selectLabel": "Show review from",
+            "autoplayMs": 6500,
+            "items": [
+              {
+                "id": "review-karan-malhotra",
+                "name": "Karan Malhotra",
+                "role": "Design Lead, Koramangala",
+                "service": "Smash Burgers & Brioche",
+                "rating": 5,
+                "date": "December 2026",
+                "quote": "Finally a delivery burger that doesn't arrive steamed and soggy. The brioche stays pillowy, the edges are lacy and crisp, and that ember sauce is unreal."
+              },
+              {
+                "id": "review-priya-nair",
+                "name": "Priya Nair",
+                "role": "Marketing Head, Indiranagar",
+                "service": "Fire-Grilled Rice Bowls",
+                "rating": 5,
+                "date": "November 2026",
+                "quote": "Our whole team orders from EmberDash twice a week because everyone can grab what they want—bowls, ramen, wraps—in a single hot delivery right on schedule."
+              },
+              {
+                "id": "review-devika-sen",
+                "name": "Devika Sen",
+                "role": "Software Engineer, HSR Layout",
+                "service": "Wok Asian Bowls & Ramen",
+                "rating": 5,
+                "date": "October 2026",
+                "quote": "Packing the ramen broth separately is a game changer. Five minutes after the rider rings, it tastes straight out of a bustling noodle bar."
+              },
+              {
+                "id": "review-arjun-verma",
+                "name": "Arjun Verma",
+                "role": "Producer, Bellandur",
+                "service": "Wood-Fired Flatbreads",
+                "rating": 5,
+                "date": "September 2026",
+                "quote": "The blistered sourdough crust actually has chew and char even after a 20-minute ride. Hands down our Friday night staple."
+              },
+              {
+                "id": "review-rhea-kapoor",
+                "name": "Rhea Kapoor",
+                "role": "Founder, Richmond Town",
+                "service": "Party Boxes & Catering",
+                "rating": 5,
+                "date": "August 2026",
+                "quote": "Booked party boxes for 45 guests during our product launch. Labels were crisp, dips stayed chilled, hot mains stayed steaming, and zero stress on our end."
+              },
+              {
+                "id": "review-kabir-sharma",
+                "name": "Kabir Sharma",
+                "role": "Content Creator, JP Nagar",
+                "service": "Artisan Loaded Wraps",
+                "rating": 4,
+                "date": "July 2026",
+                "quote": "Generous fillings, bright house slaw, and seriously bold smoky seasoning. The toasted wrap holds together cleanly from first bite to last."
+              }
+            ],
+            "ctaHeading": "Ready to taste restaurant-grade delivery at home?",
+            "ctaDescription": "Place your first combo order today and enjoy 20% off with priority insulated delivery.",
+            "primaryButton": "Order Now",
+            "primaryButtonHref": "/#contact",
+            "secondaryButton": "View All Kitchens",
+            "secondaryButtonHref": "/#services"
+          }
+        },
+        "FAQ": {
+          "EmberDashFAQ1": {
+            "eyebrow": "Delivery FAQ",
+            "headingPrefix": "Everything Before Your",
+            "headingHighlight": "First",
+            "headingSuffix": "Order",
+            "description": "Quick answers on delivery speed, multi-kitchen carts, packaging, allergens, and group catering.",
+            "items": [
+              {
+                "id": "faq-speed",
+                "question": "How fast do orders arrive, and how do you keep food hot?",
+                "answer": "Most orders hit your doorstep in 22 to 28 minutes. Every dish is packed in vented, double-walled kraft cartons or separate broth cups and dispatched inside insulated thermal bags so crusts stay crisp and bowls stay piping hot."
+              },
+              {
+                "id": "faq-multi-kitchen",
+                "question": "Can I mix dishes from different kitchens in one order?",
+                "answer": "Yes! All six EmberDash kitchen concepts operate under one roof with synchronized firing times, so your smash burger, ramen bowl, and wood-fired flatbread all leave the kitchen together in a single delivery."
+              },
+              {
+                "id": "faq-dietary",
+                "question": "Do you offer vegetarian, vegan, or allergy-friendly meals?",
+                "answer": "Absolutely. Every kitchen clearly marks vegetarian, vegan, dairy-free, and high-protein dishes. We maintain separate prep zones and clearly list allergens when you note dietary needs in your order."
+              },
+              {
+                "id": "faq-hours",
+                "question": "What are your daily opening and late-night delivery hours?",
+                "answer": "EmberDash delivers 7 days a week from 11:00 AM to 11:30 PM. Selected smash burgers, loaded wraps, and dessert boxes stay open for late-night orders every Friday and Saturday."
+              },
+              {
+                "id": "faq-catering",
+                "question": "Can I pre-order party boxes or recurring office lunches?",
+                "answer": "Yes! We serve startups, studios, birthdays, and house gatherings for 10 to 150+ guests with custom multi-cuisine platters, GST invoicing, labeled eco boxes, and scheduled delivery windows."
+              },
+              {
+                "id": "faq-packaging",
+                "question": "Is your packaging eco-friendly and microwave-safe?",
+                "answer": "All bowls, wrap sleeves, and catering trays use FSC-certified recyclable kraft board with plant-based liners. Everything except our foil-lined crisp vents is safe for quick reheating."
+              },
+              {
+                "id": "faq-hygiene",
+                "question": "What food safety and kitchen hygiene standards do you follow?",
+                "answer": "Our flagship kitchen is FSSAI-certified with digital temperature checks, daily supplier audits, color-coded prep stations, RO-filtered cooking water, and tamper-evident seal stickers on every bag."
+              }
+            ],
+            "supportTitle": "Still have a question?",
+            "supportDescription": "Tell us your cravings, pin code, or event size—our kitchen desk replies fast.",
+            "supportButton": "Message Our Kitchen",
+            "supportButtonHref": "/#contact"
+          }
+        },
+        "Contact": {
+          "EmberDashContact1": {
+            "eyebrow": "Order & Catering",
+            "headingPrefix": "Craving Something",
+            "headingHighlight": "Fresh",
+            "headingSuffix": "Tonight?",
+            "description": "Share your favorite dishes, delivery area, or group event details. Our kitchen desk will confirm your order, combo pricing, and exact delivery window right away.",
+            "info": [
+              {
+                "icon": "phone",
+                "label": "Order or WhatsApp",
+                "value": "+91 98450 77210",
+                "href": "tel:+919845077210"
+              },
+              {
+                "icon": "mail",
+                "label": "Email our kitchen",
+                "value": "orders@emberdash.in",
+                "href": "mailto:orders@emberdash.in"
+              },
+              {
+                "icon": "pin",
+                "label": "Flagship cloud kitchen",
+                "value": "18 Flamehouse Lane, Koramangala"
+              },
+              {
+                "icon": "clock",
+                "label": "Delivery hours",
+                "value": "Mon – Sun, 11:00 AM – 11:30 PM"
+              }
+            ],
+            "badge": "20% off your first combo order",
+            "form": {
+              "title": "Start Your Order or Catering Request",
+              "subtitle": "Tell us what you are craving and we will share live menu links and combo savings.",
+              "fields": {
+                "name": {
+                  "label": "Full name",
+                  "placeholder": "Your name"
+                },
+                "email": {
+                  "label": "Email address",
+                  "placeholder": "you@example.com"
+                },
+                "phone": {
+                  "label": "Phone / WhatsApp",
+                  "placeholder": "+91 98XXX XXXXX"
+                },
+                "service": {
+                  "label": "Preferred kitchen",
+                  "placeholder": "Select a kitchen",
+                  "options": [
+                    "Fire-Grilled Rice Bowls",
+                    "Artisan Loaded Wraps",
+                    "Smash Burgers & Brioche",
+                    "Wok Asian Bowls & Ramen",
+                    "Wood-Fired Flatbreads",
+                    "Party Boxes & Catering"
+                  ]
+                },
+                "message": {
+                  "label": "Order details & area",
+                  "placeholder": "Delivery neighborhood, spice level, preferred time, or guest count for catering…"
+                }
+              },
+              "submit": "Send Order Request",
+              "sending": "Sending…",
+              "privacyNote": "We only use your details to confirm your order and delivery slot.",
+              "errors": {
+                "required": "This field is required.",
+                "email": "Enter a valid email address.",
+                "submit": "Something went wrong while sending. Please try again."
+              },
+              "success": {
+                "title": "Order request received!",
+                "description": "Our EmberDash kitchen desk will reach out shortly with confirmation and your hot delivery ETA.",
+                "button": "Send another request"
+              }
+            }
+          }
+        },
+        "Footer": {
+          "EmberDashFooter1": {
+            "logo": "assets/logo.svg",
+            "logoImage": "assets/logo.svg",
+            "logoAlt": "EmberDash Kitchen",
+            "logoHref": "/",
+            "tagline": "Fire-Grilled. Delivered Fast.",
+            "description": "Chef-crafted multi-cuisine cloud kitchen delivering flame-grilled bowls, wraps, smash burgers, ramen, and wood-fired flatbreads piping hot in 25 minutes.",
+            "cta": {
+              "headingPrefix": "Ready for Hot,",
+              "headingHighlight": "Restaurant-Grade",
+              "headingSuffix": "Delivery?",
+              "description": "Order your first combo box now and get 20% off with priority insulated dispatch.",
+              "primaryButton": "Order Now",
+              "primaryButtonHref": "/#contact",
+              "secondaryButton": "Explore Kitchens",
+              "secondaryButtonHref": "/#services"
+            },
+            "columns": [
+              {
+                "title": "Quick Links",
+                "links": [
+                  {
+                    "name": "Home",
+                    "href": "/"
+                  },
+                  {
+                    "name": "About",
+                    "href": "/#about"
+                  },
+                  {
+                    "name": "Kitchens",
+                    "href": "/#services"
+                  },
+                  {
+                    "name": "Menu",
+                    "href": "/#gallery"
+                  },
+                  {
+                    "name": "Reviews",
+                    "href": "/#testimonial"
+                  },
+                  {
+                    "name": "Contact",
+                    "href": "/#contact"
+                  }
+                ]
+              },
+              {
+                "title": "Our Kitchens",
+                "links": [
+                  {
+                    "name": "Fire-Grilled Rice Bowls",
+                    "href": "/#services"
+                  },
+                  {
+                    "name": "Artisan Loaded Wraps",
+                    "href": "/#services"
+                  },
+                  {
+                    "name": "Smash Burgers & Brioche",
+                    "href": "/#services"
+                  },
+                  {
+                    "name": "Wok Asian Bowls & Ramen",
+                    "href": "/#services"
+                  },
+                  {
+                    "name": "Wood-Fired Flatbreads",
+                    "href": "/#services"
+                  },
+                  {
+                    "name": "Party Boxes & Catering",
+                    "href": "/#services"
+                  }
+                ]
+              }
+            ],
+            "contactTitle": "Get in Touch",
+            "contact": [
+              {
+                "icon": "phone",
+                "label": "Order or WhatsApp",
+                "value": "+91 98450 77210",
+                "href": "tel:+919845077210"
+              },
+              {
+                "icon": "mail",
+                "label": "Email our kitchen",
+                "value": "orders@emberdash.in",
+                "href": "mailto:orders@emberdash.in"
+              },
+              {
+                "icon": "pin",
+                "label": "Flagship cloud kitchen",
+                "value": "18 Flamehouse Lane, Koramangala"
+              },
+              {
+                "icon": "clock",
+                "label": "Delivery hours",
+                "value": "Mon – Sun, 11:00 AM – 11:30 PM"
+              }
+            ],
+            "socialTitle": "Follow us",
+            "social": [
+              {
+                "name": "Instagram",
+                "icon": "instagram",
+                "href": "https://www.instagram.com"
+              },
+              {
+                "name": "Facebook",
+                "icon": "facebook",
+                "href": "https://www.facebook.com"
+              },
+              {
+                "name": "Pinterest",
+                "icon": "pinterest",
+                "href": "https://www.pinterest.com"
+              },
+              {
+                "name": "YouTube",
+                "icon": "youtube",
+                "href": "https://www.youtube.com"
+              }
+            ],
+            "bottomBar": {
+              "copyright": "© 2026 EmberDash Kitchen. All rights reserved.",
+              "poweredBy": {
+                "prefix": "Powered by",
+                "name": "Lestow",
+                "href": "https://lestow.com"
+              },
+              "links": [
+                {
+                  "name": "",
+                  "href": ""
+                },
+                {
+                  "name": "",
+                  "href": ""
+                }
+              ],
+              "backToTopLabel": "Back to top"
+            }
+          }
+        }
+      }
+    }
+  },
+  "order": 386,
+  "status": "Active"
+}

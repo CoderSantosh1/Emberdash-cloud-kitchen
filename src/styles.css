@@ -1,0 +1,47 @@
+@import "tailwindcss";
+@source "../components";
+@source "../lib";
+@source "../src";
+@source "../index.html";
+
+:root {
+  --hero-bg: #6B1D14;
+  --font-body: "Manrope", Arial, Helvetica, sans-serif;
+  --font-sans: var(--font-body);
+  --header-bg: #45140C;
+  --background: #ffffff;
+  --color-navy: #1F1412;
+  --color-text: #1F1412;
+  --foreground: #1F1412;
+  --hero-title: #ffffff;
+  --primary-bg: #6B1D14;
+  --color-brand: #6B1D14;
+  --color-muted: #6B5852;
+  --color-white: #ffffff;
+  --font-button: "Manrope", Arial, Helvetica, sans-serif;
+  --header-text: #ffffff;
+  --color-accent: #F4A236;
+  --font-heading: "Bricolage Grotesque", "Manrope", sans-serif;
+  --primary-text: #ffffff;
+  --secondary-bg: #F4A236;
+  --color-heading: #1F1412;
+  --color-primary: #6B1D14;
+  --color-lavender: #FDF9F6;
+  --secondary-text: #1F1412;
+  --color-background: #ffffff;
+  --color-foreground: #1F1412;
+  --color-text-light: #6B5852;
+  --color-primary-dark: #45140C;
+  --color-primary-light: #C44D2B;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-body);
+  background: var(--background);
+  color: var(--foreground);
+}
